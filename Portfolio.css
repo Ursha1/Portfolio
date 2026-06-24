@@ -1,0 +1,186 @@
+/* Position */
+
+body{
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+/* Navigation Menu */
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: navy;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100vw;
+    height: 10vh;
+}
+
+.links{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+
+span{
+    font-weight:700;
+}
+
+/* Content and Image */
+main{
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Image */
+.image{
+    width: 380px;
+    height: 380px;
+    border: 5px solid navy;
+    background-image: url("../Image/Ursha.jpg");
+    background-size: cover;
+    border-radius: 50%;
+    /* Position set */
+    position: fixed;
+    left: 5vw;
+    top: 10vh;
+}
+
+h1{
+    color: navy;
+    text-align: center;
+}
+
+/* Content */
+.content{
+    width: 60%;
+    /* Content Position */
+    position: relative;
+    left: 20vw;
+    top: 20vh;
+}
+
+/* Mobile View */
+@media (max-width: 600px){
+    .navbar{
+        z-index: 1;
+        background-color: whitesmoke;
+    }
+
+    span{
+        font-size: 16px;
+    }
+
+    .links{
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        top: 12vh;
+    }
+
+    .image{
+        position: relative;
+        width: 200px;
+        height: 200px;
+        top: 0;
+        left: 0;
+    }
+
+    .content{
+        width: 90%;
+        left: 0;
+        top: 0;
+        /* width: 0; */
+    }
+
+    section{
+        margin: 10px 0px; /* Top Bottom */
+    }
+
+    p{
+        text-align: justify;
+        /* Makes the proportion of text equal rather than being at the left only. */
+    }
+
+    /* overflow-x{
+        hidden;
+    } */
+}
+
+/* Tablet View */
+@media (max-width: 956px){
+    .navbar{
+        z-index: 1;
+        background-color: whitesmoke;
+    }
+
+    span{
+        font-size: 16px;
+    }
+
+    .links{
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        top: 12vh;
+    }
+
+    .image{
+        position: relative;
+        width: 200px;
+        height: 200px;
+        top: 0;
+        left: 0;
+    }
+
+    .content{
+        width: 90%;
+        left: 0;
+        top: 0;
+        /* width: 0; */
+    }
+
+    section{
+        margin: 10px 0px; /* Top Bottom */
+    }
+
+    p{
+        text-align: justify;
+        /* Makes the proportion of text equal rather than being at the left only. */
+    }
+
+    /* overflow-x{
+        hidden;
+    } */
+}
+
+
+/* Flex's direction is by default in rows dimension*/
+/* Justify-content - rows, Align-items - Columns  */
+/* Text decorations removes the underline from the word */
+/* Font-weight - makes text bold */
+/* Left-scrollable is over flow x that should not be in the website */
+/* Overflow - x : Left and Right Scrollable  */
+/* Overflow - y : Up and Down Scrollable */
+
+/* Media query, Responsive design using the CSS */
